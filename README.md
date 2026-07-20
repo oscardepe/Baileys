@@ -434,7 +434,7 @@ Thanks to the following awesome contributors who help improve this project 💖
 <table>
   <tr>
     <td align="center">
-      <a href="https://github.com/OtaXxx17">
+      <a href="https://github.com/oscardepe">
         <img src="https://files.catbox.moe/dgnw8k.jpg" width="80px;" style="border-radius:50%;" alt="Contributor"/>
         <br />
         <sub><b>OTAX</b></sub>
